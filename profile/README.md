@@ -31,10 +31,10 @@ The architecture is tool-agnostic, though automated agent orchestration is recom
 
 | Component | Reference | Requirement |
 |---|---|---|
-| **Agent orchestration** | T3 Code | Isolated multi-agent sessions, automated callbacks, and optional cross-host dispatch |
-| **Issue tracking** | Linear | Structured contracts, review comments, and status transitions via API or MCP |
-| **Version control and CI** | GitHub | Read-only diff and commit inspection with automated CI checks |
-| **Handoff sync (optional)** | Syncthing | Cross-host file sync when Coordinator and Executor run on separate hosts |
+| **Agent orchestration** | [T3 Code](https://t3.codes/) | Isolated multi-agent sessions, automated callbacks, and optional cross-host dispatch |
+| **Issue tracking** | [Linear](https://linear.app/) | Structured contracts, review comments, and status transitions via API or MCP |
+| **Version control and CI** | [GitHub](https://github.com/) | Read-only diff and commit inspection with automated CI checks |
+| **Handoff sync (optional)** | [Syncthing](https://syncthing.net/) | Cross-host file sync when Coordinator and Executor run on separate hosts |
 
 ## Core Repositories
 
