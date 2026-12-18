@@ -38,7 +38,7 @@ The architecture is tool-agnostic, though automated agent orchestration is recom
 
 ## Core Repositories
 
-- [`cortex-control/orchestration`](https://github.com/cortex-control/orchestration): shared deterministic CLI checks (`checks.gate`, `checks.artifacts`), local issue cache and dependency graph (`retrieval`), and Executor protocol guides
+- [`cortex-control/orchestration`](https://github.com/cortex-control/orchestration): shared deterministic CLI checks (`checks.gate`, `checks.artifacts`), local issue cache and dependency graph (`retrieval`), and protocol guides
 - [`cortex-control/coordinator-template`](https://github.com/cortex-control/coordinator-template): template for initializing a project Coordinator workspace (`AGENTS.md`, rules, skills, operational docs, and tests)
 
 Each project maintains its own Coordinator repository, typically private under a dedicated organization to keep it separate from target and personal repositories. Shared commit conventions for Coordinator and tooling repositories are defined in [`CONTRIBUTING.md`](https://github.com/cortex-control/.github/blob/main/CONTRIBUTING.md).
