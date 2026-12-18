@@ -27,7 +27,13 @@ A Coordinator–Executor framework for auditable AI-assisted software engineerin
 
 ## Reference Stack
 
-The architecture is tool-agnostic, though automated agent orchestration is recommended so the Maintainer does not become a meat proxy relaying prompts between the Coordinator and Executor.
+The architectural principles are tool-agnostic. The reference
+implementation uses the stack below. Adopting other tools may require
+adapting integrations, operational procedures, and deterministic checks.
+
+Automated agent orchestration is recommended so the Maintainer does
+not become a meat proxy relaying prompts between the Coordinator and
+Executor.
 
 | Component | Reference | Requirement |
 |---|---|---|
