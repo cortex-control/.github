@@ -1,14 +1,20 @@
-# Commit Message Convention (Brain Repositories)
+# Commit Message Convention
 
-Repositories under `harishartanto-brains` follow the shared Conventional Commits
-convention in [`harishartanto/.github/CONTRIBUTING.md`](https://github.com/harishartanto/.github/blob/main/CONTRIBUTING.md),
-with the following override for Brain repositories.
+Repositories under `cortex-control` follow the shared
+[commit message convention](https://github.com/harishartanto/.github/blob/main/CONTRIBUTING.md)
+based on Conventional Commits v1.0.0.
 
-## Brain-specific rule: operational files are not `docs`
+Read and apply that guide when writing or reviewing commits.
 
-In Brain repositories, `AGENTS.md`, `.agents/rules/**`, `.agents/skills/**`,
-and operational procedure files that govern agent workflow define system
-behavior rather than passive documentation. Map changes as follows:
+## Coordinator-specific rules
+
+In Coordinator repositories, `AGENTS.md`, `.agents/rules/**`,
+`.agents/skills/**`, and procedures that govern the workflow
+define system behavior. Classify changes to these files by
+their operational effect, even for Markdown files.
+
+The following mapping takes precedence over the general
+type definitions for these repositories.
 
 - `feat` — new rule, skill, workflow, or operational policy/behavior change
 - `fix` — broken command, script, or incorrect operational instruction
@@ -18,19 +24,3 @@ behavior rather than passive documentation. Map changes as follows:
   change
 - `docs` — human-facing documentation only (e.g., `README.md`,
   `CONTRIBUTING.md`)
-
-Examples:
-
-- `feat(skills): add plan review skill`
-- `fix(review): align gate command flags in review skill`
-- `docs: clarify human overview in README.md`
-
-```text
-refactor(rules)!: replace phase validator with four-gate CLI
-
-The nine-phase manual JSON validator duplicated state already tracked in git
-and Linear. Moving checks to four focused gates removes redundant handoff
-steps.
-
-BREAKING CHANGE: `checks.phase` is removed; call `checks.gate` instead.
-```
