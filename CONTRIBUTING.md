@@ -6,9 +6,10 @@ based on Conventional Commits v1.0.0.
 
 Read and apply that guide when writing or reviewing commits.
 
-## Coordinator-specific rules
+## Agent workspace-specific rules
 
-In Coordinator repositories, `AGENTS.md`, `.agents/rules/**`,
+In agent workspaces, including Coordinator and framework management
+repositories, `AGENTS.md`, `.agents/rules/**`,
 `.agents/skills/**`, and procedures that govern the workflow
 define system behavior. Classify changes to these files by
 their operational effect, even for Markdown files.
